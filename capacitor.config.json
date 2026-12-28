@@ -1,0 +1,9 @@
+﻿{
+  "appId": "uk.co.holidayperks.app",
+  "appName": "Holidayperks",
+  "webDir": "www",
+  "server": {
+    "url": "https://holidayperks.co.uk",
+    "cleartext": false
+  }
+}
